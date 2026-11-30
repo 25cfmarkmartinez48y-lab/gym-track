@@ -1,8 +1,8 @@
 /* GYM TRACK V5 – rediseño de Inicio y Entrenar (compatible con gt2) */
 (()=>{const s=document.createElement('style');s.textContent=`
 body[data-tab=home]{--a:#ff4d8d}
-h1{margin-bottom:6px}
-.hd{color:var(--m);font-size:14px;margin-top:4px;text-transform:capitalize}
+h1{margin:12px 0 6px}
+.hd{color:var(--m);font-size:14px;margin-top:0;text-transform:capitalize}
 .hcard{background:var(--s);border:1px solid #242424;border-radius:24px;padding:20px;margin:14px 0}
 .hcard h2{font-size:26px;margin:2px 0 6px;letter-spacing:-.6px}
 .cta{flex:1;background:#fff;color:#000;border-radius:16px;padding:15px;font-size:16px}
@@ -29,14 +29,14 @@ Home=function(){
  const w=wkD(),t=td(),ws=S.h.filter(h=>w.includes(h.d)),days=new Set(ws.map(h=>h.d)).size,vol=ws.reduce((a,h)=>a+h.vol,0),st=streak(),kc=Math.round(S.f.filter(x=>x.d==t).reduce((a,x)=>a+x.k,0)),
  ln=S.h.length?S.h[S.h.length-1].name:'',ix=S.r.findIndex(r=>r.n==ln),nx=S.r.length?S.r[(ix+1)%S.r.length]:null,prs=S.h.slice(-10).reverse().flatMap(h=>h.prs.map(p=>[p,h.d])).slice(0,3),
  hr=new Date().getHours(),a=S.a,P='#ff4d8d',Y='#ffd60a',C='#22d3ee';
- return `<div class="hd">${new Date().toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})}</div><h1>${hr<13?'Buenos días':hr<20?'Buenas tardes':'Buenas noches'}${S.p.name?', '+esc(S.p.name):''}</h1>
+ return `<div style="height:14px"></div><div class="hd">${new Date().toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})}</div><h1>${hr<13?'Buenos días':hr<20?'Buenas tardes':'Buenas noches'}${S.p.name?', '+esc(S.p.name):''}</h1>
 <div class="hcard"><div class="rings"><svg width="140" height="140" viewBox="0 0 140 140">${ring(60,days/S.p.goal,P)}${ring(46,st/7,Y)}${ring(32,kc/S.p.kcal,C)}</svg><div class="lg"><div><b style="color:${P}">${days}/${S.p.goal}</b><span>entrenos esta semana</span></div><div><b style="color:${Y}">${st}</b><span>días de racha</span></div><div><b style="color:${C}">${kc}</b><span>kcal de ${S.p.kcal} hoy</span></div></div></div></div>
 <div class="hcard">${a?`<div class="m">Entreno en curso</div><h2>${esc(a.name)}</h2><div class="r" style="margin-top:14px"><button class="cta" onclick="go('train')">Continuar</button></div>`:`<div class="m">${nx?'Toca hoy':'Sin rutinas todavía'}</div><h2>${nx?esc(nx.n):'Entreno libre'}</h2>${nx?`<div class="m">${esc(nx.e.slice(0,4).join(', '))}${nx.e.length>4?'…':''}</div>`:''}<div class="r" style="margin-top:14px"><button class="cta" onclick="${nx?`startR(${S.r.indexOf(nx)})`:`startE('Entreno libre',[])`}">Empezar</button><button onclick="go('train')" style="padding:15px 18px">Rutinas</button></div>`}</div>
 <div class="wd">${w.map((d,i)=>`<div class="dy ${S.h.some(h=>h.d==d)?'on':''} ${d==t?'hoy':''}"><span>${'LMXJVSD'[i]}</span><i></i></div>`).join('')}</div>
 <div class="hcard st"><div><div class="n">${vol}</div><div class="m">kg esta semana</div></div><div><div class="n">${S.h.length}</div><div class="m">entrenos en total</div></div></div>
 ${Date.now()-S.bk>12096e5?`<div class="noteCard">Hace más de 14 días de tu última copia. <button class="chip" style="margin-left:8px" onclick="exp()">Hacer copia</button></div>`:''}
 ${prs.length?`<h2>Últimos récords</h2>${prs.map(([p,d])=>`<div class="r sp" style="padding:8px 0"><b>${esc(p)}</b><span class="m">${d}</span></div>`).join('')}`:''}`};
-Tr=function(){return `<h1>Entrenar</h1><button class="p" onclick="startE('Entreno libre',[])">Empezar entreno libre</button>
+Tr=function(){return `<div style="height:34px"></div><h1>Entrenar</h1><button class="p" onclick="startE('Entreno libre',[])">Empezar entreno libre</button>
 <div class="rowt"><h2>Mis rutinas</h2><button class="chip" onclick="routineEditor()">+ Nueva</button></div>
 ${S.r.length?S.r.map((r,i)=>`<div class="rt"><div><b>${esc(r.n)}</b><div class="m" style="margin:2px 0 6px">${r.e.length} ejercicios: ${esc(r.e.slice(0,3).join(', '))}${r.e.length>3?'…':''}</div><a onclick="routineEditor(${i})">Editar</a><a class="d2" onclick="delR(${i})">Borrar</a></div><button class="go" onclick="startR(${i})">Empezar</button></div>`).join(''):emptyBox('Aún no tienes rutinas. Crea una o importa un programa.')}
 <h2>Programas listos</h2><div class="hs">${Object.keys(PRG).map(k=>`<button class="chip" onclick="impP('${k}')">${esc(k)}</button>`).join('')}</div>
