@@ -40,3 +40,6 @@ Limitaciones / cosas pendientes de validar
 
 V4.1 – Calculadora Harris-Benedict revisada
 Disponible desde Perfil y Nutrición. Calcula TMB, mantenimiento y objetivo según actividad y ajuste de ±250 kcal. Guarda los datos de cálculo localmente al aplicar. Mantiene los macros y permite editar las kcal manualmente. Estimación orientativa para adultos. Se ha actualizado la versión de caché PWA.
+
+
+V5 – Rediseño de Inicio (anillos de actividad, color propio rosa) y de Entrenar (filas simples, menús ⋯ para notas, tipo de serie y RIR). Archivo nuevo: v5.js. Se mantiene la clave gt2.
