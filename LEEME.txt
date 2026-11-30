@@ -1,0 +1,31 @@
+GYM TRACK V3 — actualización de V2
+
+INSTALACIÓN EN IPHONE (GitHub Pages u otro hosting HTTPS)
+1. Antes de actualizar, abre V2 > Perfil > Copia de seguridad y guarda el JSON.
+2. Descomprime este ZIP. Sube index.html, plus.js, sw.js, manifest.webmanifest,
+   los tres iconos y .nojekyll a la misma carpeta del repositorio de V2.
+   Reemplaza los archivos que coincidan. No subas el ZIP sin descomprimir.
+3. Conserva exactamente la misma URL de la web. Espera al despliegue de Pages.
+4. Abre esa URL en Safari. Cierra y vuelve a abrir la app instalada si aparece V2.
+   Si todavía no estaba instalada: Compartir > Añadir a pantalla de inicio.
+5. Comprueba el historial y las rutinas. Si faltan datos, utiliza Perfil > Restaurar
+   con el JSON de V2. No borres datos de Safari ni desinstales la PWA antes de guardar copia.
+
+DATOS
+La clave de almacenamiento de V2 (gt2) se mantiene. No hay servidor de datos,
+cuentas ni peticiones a servicios externos de alimentos. Los datos no están cifrados
+por la aplicación. El PIN es solo un bloqueo de interfaz al abrir la app.
+La persistencia y el audio/vibración están sujetos a las restricciones de iOS.
+Las fotos son opcionales, inicialmente desactivadas; se guardan comprimidas localmente
+(hasta 12), incluidas en copias JSON. Guarda las copias en un lugar privado.
+La importación CSV admite encabezados habituales de Hevy/Strong y GYM TRACK.
+No se han probado exportaciones reales de todas las versiones; verifica columnas,
+fechas y unidades (kg). Importar dos veces puede duplicar sesiones.
+
+PRUEBAS
+Sintaxis JavaScript comprobada. Prueba de interfaz Chromium a 390x844 con
+almacenamiento simulado: rutina, sesión, serie, historial, nutrición, guardado
+simulado y navegación. Safari físico, instalación y funcionamiento offline real
+pendientes de comprobar. Sin integraciones Apple Watch/Health ni avisos garantizados
+con la app cerrada. Guías de ejercicios básicas, no vídeos ni instrucciones
+individualizadas para todos los movimientos.
