@@ -2,7 +2,8 @@
 (()=>{const s=document.createElement('style');s.textContent=`
 body[data-tab=home]{--a:#ff4d8d}
 h1{margin:12px 0 6px}
-.hd{color:var(--m);font-size:14px;margin-top:0;text-transform:capitalize}
+.hd{color:var(--m);font-size:14px;margin-top:0}.hd::first-letter{text-transform:uppercase}
+.set.m{padding:0 10px}.set.m span{text-align:center}
 .hcard{background:var(--s);border:1px solid #242424;border-radius:24px;padding:20px;margin:14px 0}
 .hcard h2{font-size:26px;margin:2px 0 6px;letter-spacing:-.6px}
 .cta{flex:1;background:#fff;color:#000;border-radius:16px;padding:15px;font-size:16px}
@@ -35,7 +36,7 @@ Home=function(){
 <div class="wd">${w.map((d,i)=>`<div class="dy ${S.h.some(h=>h.d==d)?'on':''} ${d==t?'hoy':''}"><span>${'LMXJVSD'[i]}</span><i></i></div>`).join('')}</div>
 <div class="hcard st"><div><div class="n">${vol}</div><div class="m">kg esta semana</div></div><div><div class="n">${S.h.length}</div><div class="m">entrenos en total</div></div></div>
 ${Date.now()-S.bk>12096e5?`<div class="noteCard">Hace más de 14 días de tu última copia. <button class="chip" style="margin-left:8px" onclick="exp()">Hacer copia</button></div>`:''}
-${prs.length?`<h2>Últimos récords</h2>${prs.map(([p,d])=>`<div class="r sp" style="padding:8px 0"><b>${esc(p)}</b><span class="m">${d}</span></div>`).join('')}`:''}`};
+<div class="m" style="text-align:center;margin:26px 0 0">GYM TRACK v5.2</div>${prs.length?`<h2>Últimos récords</h2>${prs.map(([p,d])=>`<div class="r sp" style="padding:8px 0"><b>${esc(p)}</b><span class="m">${d}</span></div>`).join('')}`:''}`};
 Tr=function(){return `<div style="height:34px"></div><h1>Entrenar</h1><button class="p" onclick="startE('Entreno libre',[])">Empezar entreno libre</button>
 <div class="rowt"><h2>Mis rutinas</h2><button class="chip" onclick="routineEditor()">+ Nueva</button></div>
 ${S.r.length?S.r.map((r,i)=>`<div class="rt"><div><b>${esc(r.n)}</b><div class="m" style="margin:2px 0 6px">${r.e.length} ejercicios: ${esc(r.e.slice(0,3).join(', '))}${r.e.length>3?'…':''}</div><a onclick="routineEditor(${i})">Editar</a><a class="d2" onclick="delR(${i})">Borrar</a></div><button class="go" onclick="startR(${i})">Empezar</button></div>`).join(''):emptyBox('Aún no tienes rutinas. Crea una o importa un programa.')}
