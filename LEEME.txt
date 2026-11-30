@@ -1,31 +1,42 @@
-GYM TRACK V3 — actualización de V2
+GYM TRACK V4
+=============
 
-INSTALACIÓN EN IPHONE (GitHub Pages u otro hosting HTTPS)
-1. Antes de actualizar, abre V2 > Perfil > Copia de seguridad y guarda el JSON.
-2. Descomprime este ZIP. Sube index.html, plus.js, sw.js, manifest.webmanifest,
-   los tres iconos y .nojekyll a la misma carpeta del repositorio de V2.
-   Reemplaza los archivos que coincidan. No subas el ZIP sin descomprimir.
-3. Conserva exactamente la misma URL de la web. Espera al despliegue de Pages.
-4. Abre esa URL en Safari. Cierra y vuelve a abrir la app instalada si aparece V2.
-   Si todavía no estaba instalada: Compartir > Añadir a pantalla de inicio.
-5. Comprueba el historial y las rutinas. Si faltan datos, utiliza Perfil > Restaurar
-   con el JSON de V2. No borres datos de Safari ni desinstales la PWA antes de guardar copia.
+Qué cambia en esta versión
+- Mejora clara de UX para diferenciar mejor las secciones.
+- Cada pestaña tiene ahora su propio color de acento:
+  * Inicio / Entrenar: verde
+  * Progreso: azul
+  * Nutrición: naranja
+  * Perfil: violeta
+- Navegación inferior más clara, con pestaña activa más visible.
+- Cabeceras de página nuevas con mejor jerarquía visual.
+- Tarjetas y bloques más separados para distinguir mejor el contenido.
+- Entreno activo rediseñado: leyenda visual, filas de series más legibles, botones más claros y mejor separación de acciones.
+- Nutrición reorganizada para entender de un vistazo calorías, macros, agua, favoritos y plantillas.
+- Perfil reorganizado por bloques: datos, copias, privacidad y fotos.
 
-DATOS
-La clave de almacenamiento de V2 (gt2) se mantiene. No hay servidor de datos,
-cuentas ni peticiones a servicios externos de alimentos. Los datos no están cifrados
-por la aplicación. El PIN es solo un bloqueo de interfaz al abrir la app.
-La persistencia y el audio/vibración están sujetos a las restricciones de iOS.
-Las fotos son opcionales, inicialmente desactivadas; se guardan comprimidas localmente
-(hasta 12), incluidas en copias JSON. Guarda las copias en un lugar privado.
-La importación CSV admite encabezados habituales de Hevy/Strong y GYM TRACK.
-No se han probado exportaciones reales de todas las versiones; verifica columnas,
-fechas y unidades (kg). Importar dos veces puede duplicar sesiones.
+Compatibilidad
+- Mantiene la clave local gt2 para no perder la compatibilidad con los datos existentes.
+- Sigue siendo una PWA local y privada, sin servidor.
 
-PRUEBAS
-Sintaxis JavaScript comprobada. Prueba de interfaz Chromium a 390x844 con
-almacenamiento simulado: rutina, sesión, serie, historial, nutrición, guardado
-simulado y navegación. Safari físico, instalación y funcionamiento offline real
-pendientes de comprobar. Sin integraciones Apple Watch/Health ni avisos garantizados
-con la app cerrada. Guías de ejercicios básicas, no vídeos ni instrucciones
-individualizadas para todos los movimientos.
+Cómo actualizar
+1. Haz una copia de seguridad desde la app actual.
+2. Sube todos los archivos de este ZIP a tu repositorio de GitHub Pages sustituyendo los anteriores.
+3. Abre la app en el iPhone y fuerza recarga si ves la versión antigua.
+4. Si la tenías instalada como app, puede ayudarte eliminarla y volverla a instalar si Safari conserva demasiado caché.
+
+Qué conviene probar con los testers
+- Si ahora identifican mejor cada sección.
+- Si las series y botones del entreno se entienden mejor.
+- Si encuentran más fácil registrar comida.
+- Si el contraste y el tamaño visual les parece suficiente.
+- Si siguen perdiéndose en alguna pantalla concreta.
+
+Limitaciones / cosas pendientes de validar
+- Sintaxis JavaScript verificada.
+- No he podido validar Safari/iPhone físico en este entorno.
+- No he generado una captura nueva de la V4 desde aquí porque el navegador headless del entorno no ha renderizado correctamente la PWA local.
+- Conviene revisar en iPhone real: instalación PWA, persistencia, modo claro, importación CSV y temporizador flotante.
+
+V4.1 – Calculadora Harris-Benedict revisada
+Disponible desde Perfil y Nutrición. Calcula TMB, mantenimiento y objetivo según actividad y ajuste de ±250 kcal. Guarda los datos de cálculo localmente al aplicar. Mantiene los macros y permite editar las kcal manualmente. Estimación orientativa para adultos. Se ha actualizado la versión de caché PWA.
