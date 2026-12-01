@@ -43,3 +43,6 @@ Disponible desde Perfil y Nutrición. Calcula TMB, mantenimiento y objetivo seg�
 
 
 V5.2 – Caché sin HTTP cache, archivos con ?v=5.2 y versión visible en Inicio. Antes: V5.1 – Rediseño de Inicio (anillos de actividad, color propio rosa) y de Entrenar (filas simples, menús ⋯ para notas, tipo de serie y RIR). Archivo nuevo: v5.js. Se mantiene la clave gt2.
+
+V5.3 — Training Update
+Nuevo archivo training.js (necesario). Subir todos los archivos a la misma ubicación. Hacer copia JSON antes de actualizar. Conserva gt2 y el formato de rutinas anterior; añade configuraciones por ejercicio. Inicio, Progreso, Nutrición y Perfil mantienen sus renderizadores originales. Validación de sintaxis realizada; pendiente prueba en Safari/iPhone real.
