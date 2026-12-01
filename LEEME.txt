@@ -46,3 +46,8 @@ V5.2 – Caché sin HTTP cache, archivos con ?v=5.2 y versión visible en Inicio
 
 V5.3 — Training Update
 Nuevo archivo training.js (necesario). Subir todos los archivos a la misma ubicación. Hacer copia JSON antes de actualizar. Conserva gt2 y el formato de rutinas anterior; añade configuraciones por ejercicio. Inicio, Progreso, Nutrición y Perfil mantienen sus renderizadores originales. Validación de sintaxis realizada; pendiente prueba en Safari/iPhone real.
+
+
+Revisión V5.3.1
+- Corregida la visualización de la biblioteca al añadir ejercicios: el nombre del ejercicio y el grupo muscular ahora aparecen claramente separados.
+- El control de favorito en la biblioteca ahora usa un botón con estrella, sin el texto “Favorito”, para una interfaz más limpia.
