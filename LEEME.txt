@@ -1,3 +1,6 @@
+ACTUALIZACIÓN VISUAL V5.5 — LOGO
+Iconos PNG reales de 180, 192 y 512 px, logotipo en Inicio y bloqueo PIN, imagen promocional opcional. Se mantiene la clave gt2 y las funciones originales. Antes de reinstalar la PWA, exporta una copia JSON desde Perfil. Sube los archivos al mismo repositorio y URL. La imagen promocional no se muestra automáticamente.
+
 GYM TRACK V4
 =============
 
