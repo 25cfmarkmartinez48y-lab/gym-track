@@ -62,3 +62,13 @@ Perfil > Preferencias de entrenamiento: elige objetivo, experiencia y activa/des
 
 V5.6 — PROGRESO
 Tres pestañas: Resumen, Ejercicios y Físico. Filtro por nombre de rutina registrada y período. Comparación de períodos consecutivos, mapa muscular, historial y marcas. Objetivos locales de fuerza y peso incluidos en exportación JSON (progressGoals y progressBodyGoal). No se cambia la clave de almacenamiento gt2. Las recomendaciones son orientativas: se excluyen calentamientos y dropsets; se comparan sesiones con igual número de series y se usa RIR cuando existe en ambas. Cuatro sesiones equivalentes sin mejoras se marcan como posible estancamiento. Para instalar, copiar todos los archivos, incluido progress.js y sw.js, al mismo sitio de publicación. Antes de actualizar, exportar JSON. No se requiere borrar el almacenamiento.
+
+V5.7 — SMART COACH / TRAINING / NUTRICIÓN (03/12/2026)
+Actualización local: mantiene la clave gt2 y el formato JSON, añade coach57.
+Inicio > Coach: recomendaciones, evaluación subjetiva, descanso por grupo e informe semanal.
+Entrenar > Preparar entrenamiento: planificación de seis semanas y adaptación por tiempo.
+Entreno activo: calentamientos opcionales, alternativas por grupo/equipamiento y +30 s de descanso.
+Perfil > Mi gimnasio: categorías disponibles e incrementos de carga.
+Nutrición > Herramientas: búsqueda Open Food Facts (Internet), códigos manuales y cámara si BarcodeDetector está disponible, recetas, macros por comida y tendencia de peso con ajuste manual de kcal. Los resultados externos pueden contener datos incompletos; comprobar etiqueta.
+La planificación es orientativa; solo aplica descarga opcional en semana 6 a ejercicios inteligentes. No altera rutinas guardadas. No mide recuperación fisiológica. No se ha implementado ajuste calórico automático, periodización adaptativa completa, emparejamiento avanzado de superseries, vídeos, nube ni APK. No se requiere servidor nuevo.
+Pruebas: sintaxis JS comprobada; navegador bloqueado por política del entorno de pruebas, por lo que queda pendiente validar interacción real, API externa y Safari/iPhone. Antes de actualizar, exportar JSON y conservar una copia de la versión anterior.
