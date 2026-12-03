@@ -72,3 +72,11 @@ Perfil > Mi gimnasio: categorías disponibles e incrementos de carga.
 Nutrición > Herramientas: búsqueda Open Food Facts (Internet), códigos manuales y cámara si BarcodeDetector está disponible, recetas, macros por comida y tendencia de peso con ajuste manual de kcal. Los resultados externos pueden contener datos incompletos; comprobar etiqueta.
 La planificación es orientativa; solo aplica descarga opcional en semana 6 a ejercicios inteligentes. No altera rutinas guardadas. No mide recuperación fisiológica. No se ha implementado ajuste calórico automático, periodización adaptativa completa, emparejamiento avanzado de superseries, vídeos, nube ni APK. No se requiere servidor nuevo.
 Pruebas: sintaxis JS comprobada; navegador bloqueado por política del entorno de pruebas, por lo que queda pendiente validar interacción real, API externa y Safari/iPhone. Antes de actualizar, exportar JSON y conservar una copia de la versión anterior.
+
+V5.8 DESIGN EDITION
+- Nueva lista de rutinas desplegables y menú de opciones.
+- Siguiente sesión sugerida según la última rutina registrada (no es un calendario de planificación).
+- Herramientas, calentamiento y alternativas accesibles desde menús.
+- Estilo común azul, superficies neutras, controles y navegación simplificados.
+- Sin cambios en la clave gt2, algoritmos de entrenamiento ni formato JSON.
+- Pruebas de sintaxis y lógica de las vistas realizadas; validación visual y táctil pendiente en dispositivos reales.
